@@ -303,7 +303,7 @@ public class LinkedListS {
             }
             current = current.next;
         }
-        return result;
+        return result.reverse();
     }
 
     public boolean palindrome() {
@@ -313,7 +313,7 @@ public class LinkedListS {
     public boolean equalsUnsorted(LinkedListS other) {
         return this.sortList().equals(other.sortList());
     }
-    
+
     public boolean equalsUnsortedNoDups(LinkedListS other) {
         return this.removeDuplicates().sortList().equals(other.removeDuplicates().sortList());
     }
